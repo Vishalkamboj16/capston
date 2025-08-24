@@ -1,0 +1,33 @@
+[
+  {
+    "set_id": "outfit_1",
+    "items": [
+      { "item_id": "item_07", "categoryid": "102" },
+      { "item_id": "item_05", "categoryid": "103" },
+      { "item_id": "item_16", "categoryid": "105" }
+    ]
+  },
+  {
+    "set_id": "outfit_2",
+    "items": [
+      { "item_id": "item_02", "categoryid": "102" },
+      { "item_id": "item_22", "categoryid": "101" }
+    ]
+  },
+  {
+    "set_id": "outfit_3",
+    "items": [
+      { "item_id": "item_56", "categoryid": "102" },
+      { "item_id": "item_06", "categoryid": "104" },
+      { "item_id": "item_20", "categoryid": "105" }
+    ]
+  },
+  {
+    "set_id": "outfit_4",
+    "items": [
+      { "item_id": "jewelry_01", "categoryid": "200" },
+      { "item_id": "item_04", "categoryid": "103" },
+      { "item_id": "item_21", "categoryid": "105" }
+    ]
+  }
+]
